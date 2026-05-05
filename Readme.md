@@ -161,7 +161,7 @@ Open `index.html`
 - <img width="1919" height="848" alt="Screenshot 2026-05-05 135927" src="https://github.com/user-attachments/assets/2eb129d8-0c47-4308-99cc-bbd505c50347" />  
 
 ---
-
+## Video Demo: [https://drive.google.com/file/d/1lq3ksukES91-11QxYi2stwaobHyjtraY/view?usp=drive_link]
 
 ## ⚠️ Disclaimer (Repeated for clarity)
 
