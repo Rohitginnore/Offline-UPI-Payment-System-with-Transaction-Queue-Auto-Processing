@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="receiptContainer" class="receipt-container">
+    <h2>💳 Transaction Receipts</h2>
+ 
+
+</div>
+<div class="buttons btn">
+    <button id="backBtn" onclick="goBack()">Dashboard</button>
+</div>
+
+
+
+     <script src="script.js"></script>
+
+
+
+ <script>
+ let data = JSON.parse(localStorage.getItem("receiptData"));
+ let container = document.getElementById("receiptContainer");
+ let title = document.getElementById("title"); 
+
+
+
+
+   if(!Array.isArray(data)){
+      renderCard(data);
+   }else{
+       container.innerHTML = "<h2>✅ Transactions Completed</h2>";
+    data.forEach(t => renderCard(t));
+   }
+
+
+  function renderCard(t){
+
+       let titleText = "";
+
+    if(t.type === "PENDING_PROCESSED"){
+        titleText = "🟡 Previous Pending Payment Completed";
+    }else{
+        titleText = "✅ Payment Successful";
+    }
+
+    container.innerHTML += `
+     <div class="receipt ${t.status.toLowerCase()}">
+           <h3>${titleText}</h3>
+        <p><b>Txn ID:</b> ${t.txnId}</p>
+        <p><b>From:</b> ${t.from}</p>
+        <p><b>To:</b> ${t.to}</p>
+        <p><b>Amount:</b> ₹${t.amount}</p>
+        <p><b>Time:</b> ${t.time}</p>
+
+        <span class="badge ${t.status.toLowerCase()}">
+            ${t.status}
+        </span>
+    </div>
+    `;
+  }
+
+</script>
+
+</body>
+</html>
