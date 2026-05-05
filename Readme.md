@@ -147,11 +147,18 @@ Open `index.html`
 
 ## 📸 Screenshots
 
-- Dashboard → `screenshots/dashboard.png`  
-- Send Money → `screenshots/send.png`  
-- Pending → `screenshots/pending.png`  
-- Receipt → `screenshots/receipt.png`  
-- History → `screenshots/history.png`  
+- sign-up Page → `<img width="1919" height="921" alt="Screenshot 2026-05-05 135555" src="https://github.com/user-attachments/assets/b536a899-1cfc-497c-af32-cb1e4f1c535c" />`
+- Login Page → `<img width="1919" height="919" alt="Screenshot 2026-05-05 135522" src="https://github.com/user-attachments/assets/547f2d84-684f-415a-9d96-18f21236f100" />`
+- After sign-up → `<img width="1919" height="923" alt="Screenshot 2026-05-05 135642" src="https://github.com/user-attachments/assets/6e211562-34e3-4dac-99ad-9cbf759d8b03" />`  
+- Dashboard → `<img width="1919" height="921" alt="Screenshot 2026-05-05 135722" src="https://github.com/user-attachments/assets/9db2752f-9f43-4fdc-bd01-cf7fc4d9d74a" />`  
+- Send Money → `<img width="1919" height="922" alt="Screenshot 2026-05-05 135746" src="https://github.com/user-attachments/assets/4b863217-e4b1-424e-a95c-4fc8165cf561" />`
+- After send Money Transaction Receipt → `<img width="1919" height="917" alt="Screenshot 2026-05-05 135816" src="https://github.com/user-attachments/assets/290e3dd2-19de-4068-a9b3-e26755bdc431" />`
+- After send Money Dashboard → `<img width="1919" height="917" alt="Screenshot 2026-05-05 135842" src="https://github.com/user-attachments/assets/9526abff-2049-4807-bbba-9055bb7e2668" />`
+- Toggle Internet OFF Dashboard → `<img width="1919" height="912" alt="Screenshot 2026-05-05 135946" src="https://github.com/user-attachments/assets/9dd9185a-789f-40c2-8d51-804e97949000" />`
+- Pending Transaction saved Offline → `<img width="1919" height="913" alt="Screenshot 2026-05-05 140018" src="https://github.com/user-attachments/assets/74907390-4ac7-4405-b000-33e9fe2f5bbe" />`  
+- After Pending Transaction completed transaction Receipt → `<img width="1915" height="910" alt="Screenshot 2026-05-05 140104" src="https://github.com/user-attachments/assets/2489f01b-1427-4f5c-8d6e-d1e088b502c9" />`  
+- All Transactions History → `<img width="1919" height="928" alt="Screenshot 2026-05-05 135904" src="https://github.com/user-attachments/assets/dec5d637-be35-4779-92e0-1a7bc66d4db0" />`
+- `<img width="1919" height="848" alt="Screenshot 2026-05-05 135927" src="https://github.com/user-attachments/assets/2eb129d8-0c47-4308-99cc-bbd505c50347" />`  
 
 ---
 
